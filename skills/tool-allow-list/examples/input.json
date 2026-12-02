@@ -1,0 +1,16 @@
+{
+  "allowed_tools": [
+    "search",
+    "read"
+  ],
+  "steps": [
+    {
+      "tool": "search",
+      "input": "invoice total policy"
+    },
+    {
+      "tool": "read",
+      "input": "docs/invoice.md"
+    }
+  ]
+}
